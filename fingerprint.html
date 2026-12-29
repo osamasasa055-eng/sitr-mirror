@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بصمة الصور · سِتر</title>
+<meta name="description" content="احسب بصمة SHA-256 لملفاتك محليًا داخل المتصفح لتوثيقها في البلاغ، واعرف الفرق بينها وبين بصمة StopNCII التي تمنع إعادة النشر.">
+<meta name="theme-color" content="#0f5b4f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2.5 6.5 9.4v13.9c0 10.3 7.2 18.3 17.5 22.2 10.3-3.9 17.5-11.9 17.5-22.2V9.4L24 2.5Z" fill="#0f5b4f"/><circle cx="24" cy="21.5" r="5.4" fill="#f7f0e3"/><path d="M24 25.4c1.9 0 3.1 1.3 3.4 3.1l.9 6.2h-8.6l.9-6.2c.3-1.8 1.5-3.1 3.4-3.1Z" fill="#f7f0e3"/></svg>
+      <span>سِتر<small>دليل الحماية من الابتزاز بالصور</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg> القائمة</button>
+    <nav class="nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="wizard.html">الخطوات الخمس</a></li>
+        <li><a href="evidence.html">حفظ الأدلة</a></li>
+        <li><a href="fingerprint.html" aria-current="page">بصمة الصور</a></li>
+        <li><a href="report.html">ملف البلاغ</a></li>
+        <li><a href="directory.html">الجهات والأرقام</a></li>
+        <li><a href="search-removal.html">حذف من البحث</a></li>
+        <li><a href="partnership.html">طلب شراكة</a></li>
+        <li><a href="privacy.html">الخصوصية</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap" style="padding-block:26px 8px">
+  <span class="kicker">الخطوة 4</span>
+  <h1 style="font-size:clamp(1.4rem,4.4vw,2.1rem)">بصمة الصور والملفات</h1>
+  <p class="muted" style="max-width:44em">هنا مسارَان مختلفان تمامًا، ويجب ألا يختلطا: بصمة <strong>تمنع إعادة النشر</strong> وتُنشأ على StopNCII.org، وبصمة <strong>توثّق الملف</strong> نحسبها هنا على جهازك. الموقع لا يرفع شيئًا ولا يحفظ شيئًا.</p>
+</div>
+
+<div class="wrap" style="padding-bottom:40px">
+
+  <div class="callout callout-danger">
+    <span class="t">تنبيه صريح</span>
+    <p>البصمة التي تُحسب في هذه الصفحة هي <strong>SHA-256</strong>، وهي بصمة توثيق فقط: تُثبت أن الملف لم يتغيّر، لكنها <strong>لا تمنع نشر الصورة</strong> ولا تُرسل إلى أي منصة. البصمة التي تمنع النشر تُنشأ على <a href="https://stopncii.org/" target="_blank" rel="noopener">StopNCII.org</a> لأن لديها اتفاقيات مع المنصات المشاركة. أي موقع آخر لا يستطيع الحذف من المنصات نيابة عنك.</p>
+  </div>
+
+  <div class="grid grid-2">
+    <div class="card">
+      <h2 style="font-size:1.1rem">ما تحسبه هذه الصفحة</h2>
+      <p class="small">بصمة SHA-256 لملف موجود على جهازك. تُقرأ بايتات الملف داخل المتصفح، ولا يُرسل الملف إلى أي مكان. تغيير بايت واحد في الملف يغيّر البصمة كلها، ولهذا تُستخدم للتوثيق.</p>
+      <ul class="checklist checked small">
+        <li>تُثبت أن الملف الذي بيدك هو نفسه الذي قُدّم للجهة.</li>
+        <li>تُثبت أن الملف لم يُعدّل بعد تاريخ محدد.</li>
+        <li>تُدرج في ملف البلاغ بجانب اسم كل دليل.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 style="font-size:1.1rem">ما تمنع به النشر فعليًا</h2>
+      <ol class="steps-flow small">
+        <li><b>StopNCII.org</b> تُنشئ بصمة داخل متصفحك وتُرسل البصمة وحدها دون الصورة، ثم تبحث المنصات المشاركة عن مطابقاتها وتزيلها.</li>
+        <li><b>احفظ رقم الحالة والـ PIN</b>؛ لا يمكن استعادتهما لاحقًا.</li>
+        <li><b>Take It Down</b> لمن كان تحت 18 سنة وقت التصوير.</li>
+      </ol>
+      <div class="cta-row">
+        <a class="btn btn-primary btn-sm" href="https://stopncii.org/" target="_blank" rel="noopener">فتح StopNCII.org</a>
+        <a class="btn btn-ghost btn-sm" href="https://takeitdown.ncmec.org/" target="_blank" rel="noopener">Take It Down</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2 style="font-size:1.1rem">احسب بصمة ملفاتك</h2>
+    <p class="small muted">اختر الصور أو المقاطع أو ملف المحادثة المصدَّر. يمكنك اختيار أكثر من ملف. لا يخرج أي ملف من جهازك.</p>
+    <div class="field">
+      <label for="fp-file">الملفات</label>
+      <input type="file" id="fp-file" multiple style="padding:10px;background:#fdfcfa;border:1px dashed #c9c2b4;border-radius:10px;width:100%">
+      <div class="help">قد يستغرق حساب الملفات الكبيرة بضع ثوانٍ. لا تغلق الصفحة أثناء الحساب.</div>
+    </div>
+    <p id="fp-status" class="small" style="color:var(--brand-dk);min-height:1.4em"></p>
+    <div class="table-wrap">
+      <table class="fp-table" aria-label="بصمات الملفات">
+        <thead><tr><th>الملف</th><th>الحجم</th><th>بصمة SHA-256</th><th>تاريخ الحساب</th><th></th></tr></thead>
+        <tbody id="fp-body">
+          <tr id="fp-empty"><td colspan="5" class="muted small" style="text-align:center;padding:22px">لا بصمات بعد. اختر ملفًا للبدء.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cta-row" style="margin-top:14px">
+      <button class="btn btn-ghost btn-sm" type="button" id="fp-download">تنزيل البصمات نصيًا</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="fp-clear">مسح القائمة</button>
+    </div>
+    <p class="small muted" style="margin-top:12px">تُحفظ القائمة في متصفحك فقط، وقد تُمسح عند مسح بيانات المتصفح. نزّل نسخة نصية بعد كل مرة.</p>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2 style="font-size:1.1rem">كيف تستخدم البصمة في البلاغ؟</h2>
+    <p class="small">اكتب في ملف البلاغ، في خانة الدليل: «ملف باسم <span class="kbd">IMG_2031.jpg</span> بصمته <span class="kbd">a3f5…</span> محسوبة بتاريخ …». بهذا يستطيع المحقق التأكد أن الملف الذي سلّمته هو نفسه الذي فُحص، وأنه لم يتغيّر بعد تقديمه.</p>
+    <div class="callout callout-warn" style="margin-bottom:0">
+      <span class="t">لا ترفع الصورة إلى أي خدمة مجهولة</span>
+      <p>كل موقع يطلب منك رفع الصورة «لفحصها» قد يحتفظ بنسخة. البصمة تُحسب على جهازك، وStopNCII نفسها تعمل دون رفع الصورة.</p>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2.5 6.5 9.4v13.9c0 10.3 7.2 18.3 17.5 22.2 10.3-3.9 17.5-11.9 17.5-22.2V9.4L24 2.5Z" fill="#eaf4f1"/><circle cx="24" cy="21.5" r="5.4" fill="#0a3f37"/><path d="M24 25.4c1.9 0 3.1 1.3 3.4 3.1l.9 6.2h-8.6l.9-6.2c.3-1.8 1.5-3.1 3.4-3.1Z" fill="#0a3f37"/></svg><span>سِتر<small>دليل الحماية من الابتزاز بالصور</small></span></a>
+        <p class="small" style="margin-top:14px;color:#b9d3cd;max-width:30em">مبادرة مستقلة غير حكومية، لا تسجّل حسابات، ولا ترفع صورًا، ولا تتبّع زوارها.</p>
+      </div>
+      <div><h4>الأدوات</h4><ul><li><a href="wizard.html">الخطوات الخمس</a></li><li><a href="evidence.html">حفظ الأدلة</a></li><li><a href="fingerprint.html">بصمة الصور</a></li><li><a href="report.html">ملف البلاغ PDF</a></li></ul></div>
+      <div><h4>معلومات</h4><ul><li><a href="directory.html">الجهات والأرقام</a></li><li><a href="partnership.html">طلب شراكة</a></li><li><a href="search-removal.html">حذف من البحث</a></li><li><a href="privacy.html">الخصوصية</a></li><li><a href="https://stopncii.org/" target="_blank" rel="noopener">StopNCII.org</a></li><li><a href="https://takeitdown.ncmec.org/" target="_blank" rel="noopener">Take It Down</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year>2026</span> سِتر. للاستخدام الحر في التوعية.</span><span>آخر تحديث: ديسمبر 2026</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/sha256.js"></script>
+<script src="assets/js/fingerprint.js"></script>
+</body>
+</html>

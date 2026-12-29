@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مولّد ملف البلاغ · سِتر</title>
+<meta name="description" content="ولّد ملف بلاغ عربيًا جاهزًا للطباعة والتقديم إلى الجهة الرسمية: غلاف، وقائع، جدول أدلة، طلبات، مراجع قانونية، إقرار. يعمل داخل المتصفح بلا رفع ولا خادم.">
+<meta name="theme-color" content="#0f5b4f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2.5 6.5 9.4v13.9c0 10.3 7.2 18.3 17.5 22.2 10.3-3.9 17.5-11.9 17.5-22.2V9.4L24 2.5Z" fill="#0f5b4f"/><circle cx="24" cy="21.5" r="5.4" fill="#f7f0e3"/><path d="M24 25.4c1.9 0 3.1 1.3 3.4 3.1l.9 6.2h-8.6l.9-6.2c.3-1.8 1.5-3.1 3.4-3.1Z" fill="#f7f0e3"/></svg>
+      <span>سِتر<small>دليل الحماية من الابتزاز بالصور</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg> القائمة</button>
+    <nav class="nav" id="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="wizard.html">الخطوات الخمس</a></li>
+        <li><a href="evidence.html">حفظ الأدلة</a></li>
+        <li><a href="fingerprint.html">بصمة الصور</a></li>
+        <li><a href="report.html" aria-current="page">ملف البلاغ</a></li>
+        <li><a href="directory.html">الجهات والأرقام</a></li>
+        <li><a href="search-removal.html">حذف من البحث</a></li>
+        <li><a href="partnership.html">طلب شراكة</a></li>
+        <li><a href="privacy.html">الخصوصية</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap" style="padding-block:26px 8px">
+  <span class="kicker">الخطوة 5</span>
+  <h1 style="font-size:clamp(1.4rem,4.4vw,2.1rem)">مولّد ملف البلاغ</h1>
+  <p class="muted" style="max-width:44em">املأ ما تعرفه، واترك ما لا تعرفه فارغًا؛ سيُطبع في الملف فراغ بخط منقّط لتُكمله بيدك عند التقديم. الملف يُبنى داخل متصفحك، ولا تُرسل بياناتك إلى أي خادم.</p>
+</div>
+
+<div class="wrap" style="padding-bottom:40px">
+  <form id="report-form" autocomplete="off">
+
+    <div class="form-card">
+      <h3>1. بيانات المشتكية</h3>
+      <p class="sub">تُستخدم هذه البيانات في غلاف البلاغ وقسم الأطراف.</p>
+      <label class="chk-inline"><input type="checkbox" id="f-hidden"> تحفظ المشتكية هويتها، فيُكتب في الملف «تحفظ المشتكية هويتها»</label>
+      <div class="two-col">
+        <div class="field"><label for="f-name">الاسم الكامل</label><input type="text" id="f-name" placeholder="الاسم الرباعي"><div class="help">يمكن تركه فارغًا إذا اخترت حفظ الهوية.</div></div>
+        <div class="field"><label for="f-national">رقم الهوية / البطاقة</label><input type="text" id="f-national" inputmode="numeric" placeholder="اختياري"></div>
+      </div>
+      <div class="two-col">
+        <div class="field"><label for="f-phone">رقم هاتف المشتكية</label><input type="tel" id="f-phone" inputmode="tel" placeholder="7xxxxxxxx"></div>
+        <div class="field"><label for="f-gov">المحافظة</label>
+          <select id="f-gov">
+            <option value="">اختر المحافظة</option>
+            <option>أمانة العاصمة</option><option>صنعاء</option><option>عدن</option><option>تعز</option>
+            <option>حضرموت</option><option>الحديدة</option><option>حجة</option><option>إب</option>
+            <option>ذمار</option><option>المهرة</option><option>صعدة</option><option>البيضاء</option>
+            <option>لحج</option><option>أبين</option><option>شبوة</option><option>مأرب</option>
+            <option>الجوف</option><option>عمران</option><option>الضالع</option><option>المحويت</option>
+            <option>ريمة</option><option>سقطرى</option>
+          </select>
+        </div>
+      </div>
+      <div class="field"><label for="f-district">المديرية / العنوان</label><input type="text" id="f-district" placeholder="اختياري"></div>
+    </div>
+
+    <div class="form-card">
+      <h3>2. بيانات المشكو في حقه</h3>
+      <p class="sub">اكتب ما ظهر لك فعلًا: الرقم، اسم الحساب كما هو، دون تخمين.</p>
+      <div class="two-col">
+        <div class="field"><label for="f-suspect-phone">رقم الهاتف المستخدم</label><input type="tel" id="f-suspect-phone" inputmode="tel" placeholder="+9677xxxxxxxx"></div>
+        <div class="field"><label for="f-suspect-name">الاسم الظاهر</label><input type="text" id="f-suspect-name" placeholder="كما ظهر في المنصة"></div>
+      </div>
+      <div class="field">
+        <label>الحسابات</label>
+        <div id="accounts">
+          <div class="repeat-row">
+            <select class="acc-platform" aria-label="المنصة">
+              <option>واتساب</option><option>سناب شات</option><option>إنستغرام</option><option>فيسبوك</option>
+              <option>تلجرام</option><option>تيك توك</option><option>إكس (تويتر)</option><option>أخرى</option>
+            </select>
+            <input type="text" class="acc-handle" placeholder="اسم المستخدم أو الرقم" aria-label="اسم المستخدم">
+            <button type="button" class="icon-btn" data-remove aria-label="حذف الحساب">✕</button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-sm btn-ghost" id="add-account">+ إضافة حساب آخر</button>
+      </div>
+      <div class="field"><label for="f-suspect-notes">ملاحظات عن المشكو في حقه</label><input type="text" id="f-suspect-notes" placeholder="اختياري، مثال: يدّعي معرفة أشخاص آخرين"></div>
+    </div>
+
+    <div class="form-card">
+      <h3>3. الوقائع</h3>
+      <p class="sub">الوقائع تُكتب بصيغة محايدة: ماذا حدث، ومتى، وعلى أي وسيلة.</p>
+      <div class="three-col">
+        <div class="field"><label for="f-channel">وسيلة التواصل</label>
+          <select id="f-channel">
+            <option>واتساب</option><option>سناب شات</option><option>إنستغرام</option><option>فيسبوك</option>
+            <option>تلجرام</option><option>تيك توك</option><option>مكالمة هاتفية</option><option>أخرى</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-first">تاريخ أول تهديد</label><input type="date" id="f-first"></div>
+        <div class="field"><label for="f-last">تاريخ آخر تواصل</label><input type="date" id="f-last"></div>
+      </div>
+      <div class="two-col">
+        <div class="field"><label for="f-demand">ماذا طلب المبتز؟</label><input type="text" id="f-demand" placeholder="مال، صور إضافية، لقاء، غير ذلك"></div>
+        <div class="field"><label for="f-proof">ما الذي أرسله لإثبات حيازته؟</label><input type="text" id="f-proof" placeholder="لقطة من صورة، تسجيل مكالمة، تهديد شفهي"></div>
+      </div>
+      <div class="field"><label for="f-narrative">وصف موجز للوقائع</label>
+        <textarea id="f-narrative" placeholder="اكتب ما حدث بترتيب زمني مختصر، دون انفعال ودون تفاصيل لا تحتاجها الجهة."></textarea>
+        <div class="help">يُفضّل أن يطابق هذا الوصف ما في سجل الوقائع.</div>
+      </div>
+      <div class="two-col">
+        <div class="field"><label for="f-published">هل نُشر المحتوى؟</label>
+          <select id="f-published">
+            <option value="لم يُنشر، التهديد فقط">لم يُنشر، التهديد فقط</option>
+            <option value="نُشر على منصة واحدة">نُشر على منصة واحدة</option>
+            <option value="نُشر على أكثر من منصة">نُشر على أكثر من منصة</option>
+            <option value="غير معروف">غير معروف</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-paid">هل دُفع أي مبلغ؟</label>
+          <select id="f-paid">
+            <option value="لم يُدفع أي مبلغ">لم يُدفع أي مبلغ</option>
+            <option value="دُفع مبلغ واحد">دُفع مبلغ واحد</option>
+            <option value="دُفع أكثر من مبلغ">دُفع أكثر من مبلغ</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3>4. الأدلة وحالة الحماية</h3>
+      <p class="sub">أرقام وأوصاف مختصرة تُدرج في جدول الأدلة.</p>
+      <div class="three-col">
+        <div class="field"><label for="f-shots">عدد لقطات الشاشة</label><input type="number" id="f-shots" min="0" step="1" placeholder="مثال: 6"></div>
+        <div class="field"><label for="f-case">رقم حالة StopNCII</label><input type="text" id="f-case" placeholder="اختياري"></div>
+        <div class="field"><label for="f-hashes">بصمات الملفات</label><input type="text" id="f-hashes" placeholder="مثال: 3 ملفات موثقة بـ SHA-256"></div>
+      </div>
+      <div class="two-col">
+        <div class="field"><label for="f-chat">ملف المحادثة المصدَّر</label><input type="text" id="f-chat" placeholder="مثال: WhatsApp Chat with +967…‎.zip"></div>
+        <div class="field"><label for="f-recording">التسجيل (إن وُجد)</label><input type="text" id="f-recording" placeholder="مثال: تسجيل شاشة 14.9 ثانية"></div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3>5. الجهة والتاريخ</h3>
+      <div class="two-col">
+        <div class="field"><label for="f-authority">الجهة المقدَّم إليها</label>
+          <select id="f-authority">
+            <option>الإدارة العامة للأمن السيبراني، صنعاء</option>
+            <option>شرطة عدن، قسم الجرائم الإلكترونية</option>
+            <option>النيابة الجزائية، عدن</option>
+            <option>اتحاد نساء اليمن</option>
+            <option>أخرى (يُكتب بخط اليد)</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-date">تاريخ تحرير البلاغ</label><input type="date" id="f-date"></div>
+      </div>
+    </div>
+
+    <div class="callout callout-info">
+      <span class="t">قبل التوليد</span>
+      <p>الملف يحتوي بيانات شخصية. احفظه في مكان خاص، ولا ترسله إلى مجموعات أو أشخاص غير الجهة المختصة. لا يُرسل أي شيء من هذا النموذج إلى الإنترنت.</p>
+    </div>
+
+    <div class="cta-row" style="margin-bottom:8px">
+      <button class="btn btn-primary" type="submit" id="gen-btn">توليد ملف البلاغ PDF</button>
+      <span class="small muted" id="gen-status" style="align-self:center">جاهز، التوليد يجري داخل متصفحك</span>
+    </div>
+    <p class="small" id="form-error" style="color:var(--danger);font-weight:700;min-height:1.2em"></p>
+  </form>
+
+  <div class="card" id="result" hidden style="border-color:#cfe2dc;background:var(--brand-soft)">
+    <h2 style="font-size:1.1rem">تم توليد الملف</h2>
+    <p class="small" id="result-meta"></p>
+    <div class="cta-row">
+      <a class="btn btn-primary" id="download-pdf" href="#" download>تنزيل ملف البلاغ</a>
+      <a class="btn btn-ghost" href="directory.html">أرقام الجهات للتقديم</a>
+    </div>
+    <div class="divider"></div>
+    <h3>ما يحتويه الملف</h3>
+    <ul class="checklist checked small">
+      <li>غلاف بجدول بيانات ووسم «سري · يحتوي بيانات شخصية».</li>
+      <li>فهرس محتويات بأرقام الصفحات.</li>
+      <li>ملخص تنفيذي وجدول حالة الواقعة.</li>
+      <li>الأطراف: المشتكية والمشكو في حقه.</li>
+      <li>الوقائع في ثمانية بنود مرقّمة.</li>
+      <li>جدول الأدلة السبعة مع حالة التحقق.</li>
+      <li>ما لم يُتحقق بعد، والطلبات، والمراجع القانونية 313/254/256/257.</li>
+      <li>صفحة إقرار وتوقيع.</li>
+    </ul>
+    <p class="small muted" style="margin-top:14px">بعد الطباعة: املأ الفراغات بخط اليد، وقّع، وأرفق الأصول. احتفظ بنسخة رقمية.</p>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2.5 6.5 9.4v13.9c0 10.3 7.2 18.3 17.5 22.2 10.3-3.9 17.5-11.9 17.5-22.2V9.4L24 2.5Z" fill="#eaf4f1"/><circle cx="24" cy="21.5" r="5.4" fill="#0a3f37"/><path d="M24 25.4c1.9 0 3.1 1.3 3.4 3.1l.9 6.2h-8.6l.9-6.2c.3-1.8 1.5-3.1 3.4-3.1Z" fill="#0a3f37"/></svg><span>سِتر<small>دليل الحماية من الابتزاز بالصور</small></span></a>
+        <p class="small" style="margin-top:14px;color:#b9d3cd;max-width:30em">مبادرة مستقلة غير حكومية، لا تسجّل حسابات، ولا ترفع صورًا، ولا تتبّع زوارها.</p>
+      </div>
+      <div><h4>الأدوات</h4><ul><li><a href="wizard.html">الخطوات الخمس</a></li><li><a href="evidence.html">حفظ الأدلة</a></li><li><a href="fingerprint.html">بصمة الصور</a></li><li><a href="report.html">ملف البلاغ PDF</a></li></ul></div>
+      <div><h4>معلومات</h4><ul><li><a href="directory.html">الجهات والأرقام</a></li><li><a href="partnership.html">طلب شراكة</a></li><li><a href="search-removal.html">حذف من البحث</a></li><li><a href="privacy.html">الخصوصية</a></li><li><a href="https://stopncii.org/" target="_blank" rel="noopener">StopNCII.org</a></li><li><a href="https://takeitdown.ncmec.org/" target="_blank" rel="noopener">Take It Down</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span data-year>2026</span> سِتر. للاستخدام الحر في التوعية.</span><span>آخر تحديث: ديسمبر 2026</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+<script src="assets/js/report.js"></script>
+</body>
+</html>
